@@ -4,7 +4,12 @@
 [![rank](https://make.fun/badge/news-image-20261205/jimingkuang-glitch/news-image-20261205/rank.svg)](https://make.fun/bounty/news-image-20261205/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
 [![reward](https://make.fun/badge/news-image-20261205/jimingkuang-glitch/news-image-20261205/reward.svg)](https://make.fun/bounty/news-image-20261205?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
 
-A pure-Python program (standard library only) that draws a newspaper-style front page summing up the world news of Saturday 5 December 2026 — twelve stories verified against that day's reporting, across regions and fields, each with a headline and a short summary under a masthead that names the date — and writes it to the output directory as entry.png. It runs offline with no randomness and no clock, so two runs write byte-identical files.
+One page, twelve stories: a pure-Python program (standard library only)
+that paints a newspaper front page for Saturday 5 December 2026 — a
+masthead with the date, and twelve stories checked against that day's
+reporting, from every region and field, each with a headline and a short
+summary — and writes it as entry.png. It works offline, with no randomness
+and no clock, so running it twice writes byte-identical files.
 
 ## Run it
 
